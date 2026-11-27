@@ -38,7 +38,7 @@ by the extension itself.</p>
 <h2>What is NOT collected</h2>
 <ul>
   <li>No personal information, no identifiers, no usage statistics, no crash reports.</li>
-  <li>No browsing history. The extension only runs on ChatGPT and Claude pages, and only
+  <li>No browsing history. The extension only runs on ChatGPT, Claude and Gemini pages, and only
       to read the conversation you ask it to export.</li>
   <li>No cookies, no third-party scripts, no remote calls of any kind — including for Pro
       activation (see below).</li>
@@ -46,10 +46,10 @@ by the extension itself.</p>
 
 <h2>Conversation content</h2>
 <p>When you click Export, the extension's content script reads the conversation visible on
-the ChatGPT or Claude page you are viewing, converts it to Markdown, plain text, Word, or
+the ChatGPT, Claude or Gemini page you are viewing, converts it to Markdown, plain text, Word, or
 PDF (via the print view), and downloads the file to your device. This processing happens
 entirely on your device; conversation content is never copied out, stored separately, or
-sent anywhere. The extension does not read any page other than the ChatGPT or Claude
+sent anywhere. The extension does not read any page other than the ChatGPT, Claude or Gemini
 conversation tab you export from.</p>
 
 <h2>Pro license verification (offline — no network call)</h2>
@@ -67,10 +67,10 @@ privacy policy; ConvoExport itself holds no copy.</p>
       activation status in local browser storage.</td></tr>
   <tr><td>downloads</td><td>Save the export file (Markdown / TXT / Word / PDF) to your device
       when you click Export.</td></tr>
-  <tr><td>tabs</td><td>Find the ChatGPT or Claude tab you are exporting from, so the popup
+  <tr><td>tabs</td><td>Find the ChatGPT, Claude or Gemini tab you are exporting from, so the popup
       can talk to its content script.</td></tr>
-  <tr><td>Host access: chatgpt.com, chat.openai.com, claude.ai</td><td>Run the content
-      script on ChatGPT and Claude conversation pages only, to read the conversation you
+  <tr><td>Host access: chatgpt.com, chat.openai.com, claude.ai, gemini.google.com</td><td>Run the content
+      script on ChatGPT, Claude and Gemini conversation pages only, to read the conversation you
       ask to export (see "Conversation content" above).</td></tr>
 </table>
 
@@ -109,15 +109,15 @@ extension's store listing page.</p>
 <h2>不收集什么</h2>
 <ul>
   <li>不收集个人信息、标识符、使用统计、崩溃报告，一概不收集。</li>
-  <li>不记录浏览历史。扩展只在 ChatGPT 与 Claude 页面上运行，且只读取你要导出的那段对话。</li>
+  <li>不记录浏览历史。扩展只在 ChatGPT、Claude 与 Gemini 页面上运行，且只读取你要导出的那段对话。</li>
   <li>无 Cookie、无第三方脚本、无任何远程调用——包括 Pro 激活（见下文）。</li>
 </ul>
 
 <h2>对话内容如何处理</h2>
-<p>当你点击「导出」，扩展的内容脚本读取你正在查看的 ChatGPT 或 Claude 页面上的对话，
+<p>当你点击「导出」，扩展的内容脚本读取你正在查看的 ChatGPT、Claude 或 Gemini 页面上的对话，
 转换成 Markdown、纯文本、Word 或 PDF（经打印视图），并下载到你的设备。处理完全在本地
 进行；对话内容不会被复制出去、另行存储或发送到任何地方。扩展不会读取除你要导出的
-ChatGPT / Claude 对话标签页之外的任何页面。</p>
+ChatGPT、Claude 或 Gemini 对话标签页之外的任何页面。</p>
 
 <h2>Pro 钥匙校验（离线，不联网）</h2>
 <p>Pro 为可选付费功能。购买后你会收到一个离线激活钥匙；粘贴到扩展后，钥匙使用内置公钥
@@ -130,8 +130,8 @@ ChatGPT / Claude 对话标签页之外的任何页面。</p>
   <tr><th>权限</th><th>用途</th></tr>
   <tr><td>storage</td><td>将导出偏好、每日免费导出次数、Pro 激活状态保存在浏览器本地存储。</td></tr>
   <tr><td>downloads</td><td>在你点击「导出」时把导出文件（Markdown / TXT / Word / PDF）保存到你的设备。</td></tr>
-  <tr><td>tabs</td><td>找到你要导出的 ChatGPT 或 Claude 标签页，让弹窗与内容脚本通信。</td></tr>
-  <tr><td>站点权限：chatgpt.com、chat.openai.com、claude.ai</td><td>仅在 ChatGPT 与 Claude 对话页上运行内容脚本，读取你要导出的对话（见上「对话内容如何处理」）。</td></tr>
+  <tr><td>tabs</td><td>找到你要导出的 ChatGPT、Claude 或 Gemini 标签页，让弹窗与内容脚本通信。</td></tr>
+  <tr><td>站点权限：chatgpt.com、chat.openai.com、claude.ai、gemini.google.com</td><td>仅在 ChatGPT、Claude 与 Gemini 对话页上运行内容脚本，读取你要导出的对话（见上「对话内容如何处理」）。</td></tr>
 </table>
 
 <h2>删除数据</h2>
